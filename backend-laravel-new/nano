@@ -1,0 +1,23 @@
+public function excelImport(Request $request)
+{
+    return response()->json([
+        "students" => [
+            [
+                "name" => "STUDENT1",
+                "ability" => 1.25,
+                "z_score" => 0.85,
+                "t_score" => 58.5,
+                "grade" => "B+"
+            ]
+        ],
+        "items" => [
+            [
+                "item" => "Q1",
+                "difficulty" => -0.75,
+                "correct_count" => 120,
+                "correct_percent" => 75.0
+            ]
+        ],
+        "converged" => true
+    ]);
+}
